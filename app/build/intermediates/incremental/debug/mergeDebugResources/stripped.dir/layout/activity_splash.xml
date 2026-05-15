@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash">
+
+    <!-- Karnataka Flag -->
+    <ImageView
+        android:id="@+id/ivKarnatakaFlag"
+        android:layout_width="280dp"
+        android:layout_height="175dp"
+        android:src="@drawable/karnataka_flag"
+        android:scaleType="fitCenter"
+        android:alpha="0"
+        app:layout_constraintBottom_toTopOf="@+id/tvAppName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintVertical_bias="0.45" />
+
+    <!-- App Name -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="@color/karnataka_yellow"
+        android:textSize="36sp"
+        android:fontFamily="@font/poppins_bold"
+        android:letterSpacing="0.05"
+        android:alpha="0"
+        android:layout_marginTop="28dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivKarnatakaFlag"
+        app:layout_constraintBottom_toTopOf="@+id/tvKannada" />
+
+    <!-- Kannada text -->
+    <TextView
+        android:id="@+id/tvKannada"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ಕರ್ನಾಟಕದ ಹೆಮ್ಮೆ"
+        android:textColor="@color/karnataka_red_light"
+        android:textSize="20sp"
+        android:fontFamily="sans-serif"
+        android:alpha="0"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvAppName"
+        app:layout_constraintBottom_toTopOf="@+id/tvTagline" />
+
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Karnataka's Cultural Pride"
+        android:textColor="#CCFFFFFF"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_regular"
+        android:letterSpacing="0.1"
+        android:alpha="0"
+        android:layout_marginTop="6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvKannada"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <!-- Ornamental divider -->
+    <View
+        android:id="@+id/dividerLine"
+        android:layout_width="80dp"
+        android:layout_height="2dp"
+        android:background="@color/karnataka_yellow"
+        android:alpha="0"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTagline" />
+
+    <!-- Loading dots -->
+    <LinearLayout
+        android:id="@+id/llLoadingDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:alpha="0"
+        android:layout_marginBottom="48dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/dot_indicator"
+            android:alpha="1.0" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/dot_indicator"
+            android:alpha="0.4" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/dot_indicator"
+            android:alpha="0.2" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

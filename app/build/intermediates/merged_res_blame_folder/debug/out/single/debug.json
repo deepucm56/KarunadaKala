@@ -1,0 +1,294 @@
+[
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_chip_selected.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_chip_selected.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_play.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_fade_out.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_profile.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_arrow_forward.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_calendar.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_karnataka_flag.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/karnataka_flag.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_slide_in_right.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_free_tag.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_free_tag.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/raw_karnatakageethe.mpeg.flat",
+        "source": "com.karunadakala.app-main-74:/raw/karnatakageethe.mpeg"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.karunadakala.app-main-74:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_button_outline.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_slide_out_down.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/slide_out_down.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/font_poppins_bold.ttf.flat",
+        "source": "com.karunadakala.app-main-74:/font/poppins_bold.ttf"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_circle_white.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_circle_white.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_fragment_events.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/fragment_events.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_fragment_workshop_signup.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/fragment_workshop_signup.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_item_event.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/item_event.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_paid_tag.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_paid_tag.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/xml_data_extraction_rules.xml.flat",
+        "source": "com.karunadakala.app-main-74:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_fragment_artisan_detail.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/fragment_artisan_detail.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_pause.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_channapatnatoys.jpg.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/channapatnatoys.jpg"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_slide_out_right.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_close.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_map.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_slide_out_left.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_star.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.karunadakala.app-main-74:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_fade_in.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/font_poppins.xml.flat",
+        "source": "com.karunadakala.app-main-74:/font/poppins.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_veeragase.jpg.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/veeragase.jpg"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_gradient_overlay.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/gradient_overlay.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/font_poppins_regular.ttf.flat",
+        "source": "com.karunadakala.app-main-74:/font/poppins_regular.ttf"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_events.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_events.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_fragment_profile.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/navigation_nav_graph.xml.flat",
+        "source": "com.karunadakala.app-main-74:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_activity_splash.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_fragment_art_form_detail.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/fragment_art_form_detail.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/font_poppins_semibold.ttf.flat",
+        "source": "com.karunadakala.app-main-74:/font/poppins_semibold.ttf"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_location_pin.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_location_pin.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_dot_indicator.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/dot_indicator.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/raw_map_style_karnataka.json.flat",
+        "source": "com.karunadakala.app-main-74:/raw/map_style_karnataka.json"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_fragment_map.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_splash_logo.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_splash_logo.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_search.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.karunadakala.app-main-74:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_all_crafts.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_all_crafts.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_placeholder_art_form.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/placeholder_art_form.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_my_location.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_my_location.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/color_bottom_nav_selector.xml.flat",
+        "source": "com.karunadakala.app-main-74:/color/bottom_nav_selector.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_fragment_catalog.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_filter.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_kunaltoys.jpg.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/kunaltoys.jpg"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_status_open.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_status_open.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_catalog.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_catalog.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_slide_in_up.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/slide_in_up.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/anim_slide_in_left.xml.flat",
+        "source": "com.karunadakala.app-main-74:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_placeholder_event.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/placeholder_event.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_activity_main.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_chip_unselected.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_chip_unselected.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_dollukunitha.jpg.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/dollukunitha.jpg"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/xml_backup_rules.xml.flat",
+        "source": "com.karunadakala.app-main-74:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_splash.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_splash.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_yakshagana.jpg.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/yakshagana.jpg"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_button_red.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_button_red.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_ic_clock.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/layout_item_art_form.xml.flat",
+        "source": "com.karunadakala.app-main-74:/layout/item_art_form.xml"
+    },
+    {
+        "merged": "com.karunadakala.app-merged_res-72:/drawable_bg_search_bar.xml.flat",
+        "source": "com.karunadakala.app-main-74:/drawable/bg_search_bar.xml"
+    }
+]

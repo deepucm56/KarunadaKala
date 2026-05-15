@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/catalogFragment">
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.karunadakala.ui.catalog.CatalogFragment"
+        android:label="Catalog"
+        tools:layout="@layout/fragment_catalog">
+        <action
+            android:id="@+id/action_catalog_to_artFormDetail"
+            app:destination="@id/artFormDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/artFormDetailFragment"
+        android:name="com.karunadakala.ui.catalog.ArtFormDetailFragment"
+        android:label="Art Form Detail"
+        tools:layout="@layout/fragment_art_form_detail">
+        <argument
+            android:name="artFormId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.karunadakala.ui.map.MapFragment"
+        android:label="Map"
+        tools:layout="@layout/fragment_map">
+        <action
+            android:id="@+id/action_map_to_artisanDetail"
+            app:destination="@id/artisanDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/artisanDetailFragment"
+        android:name="com.karunadakala.ui.artisan.ArtisanDetailFragment"
+        android:label="Artisan Profile"
+        tools:layout="@layout/fragment_artisan_detail">
+        <argument
+            android:name="artisanId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/eventsFragment"
+        android:name="com.karunadakala.ui.events.EventsFragment"
+        android:label="Events"
+        tools:layout="@layout/fragment_events">
+        <action
+            android:id="@+id/action_events_to_workshopSignup"
+            app:destination="@id/workshopSignupFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out_down" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/workshopSignupFragment"
+        android:name="com.karunadakala.ui.workshop.WorkshopSignupFragment"
+        android:label="Workshop Sign-Up"
+        tools:layout="@layout/fragment_workshop_signup">
+        <argument
+            android:name="eventId"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="eventName"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.karunadakala.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

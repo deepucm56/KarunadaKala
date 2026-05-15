@@ -1,0 +1,110 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- Temple/Gopura top spire -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M54,10 L58,22 L60,22 L56,16 Z" />
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M52,10 L56,22 L58,22 L54,10 Z" />
+
+    <!-- Temple tiers -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M46,22 L62,22 L64,28 L44,28 Z" />
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M44,28 L64,28 L66,36 L42,36 Z" />
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M42,36 L66,36 L68,44 L40,44 Z" />
+
+    <!-- Crown/Mukuta -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M40,44 L68,44 L70,52 L38,52 Z" />
+
+    <!-- Crown ornaments -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M44,44 L46,50 L48,44 Z" />
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M52,44 L54,50 L56,44 Z" />
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M60,44 L62,50 L64,44 Z" />
+
+    <!-- Face oval -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M40,52 Q38,68 40,76 Q54,86 68,76 Q70,68 68,52 Z" />
+
+    <!-- Forehead mark/bindi -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M54,55 m-2,0 a2,2 0,1,0 4,0 a2,2 0,1,0 -4,0" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M46,62 Q48,60 50,62 Q48,64 46,62 Z" />
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M58,62 Q60,60 62,62 Q60,64 58,62 Z" />
+
+    <!-- Eyebrows -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M44,59 Q48,57 52,59"
+        android:strokeColor="#C0392B"
+        android:strokeWidth="1.5" />
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M56,59 Q60,57 64,59"
+        android:strokeColor="#C0392B"
+        android:strokeWidth="1.5" />
+
+    <!-- Nose -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M54,66 L52,70 L56,70 Z" />
+
+    <!-- Lips -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M48,74 Q54,78 60,74 Q54,76 48,74 Z" />
+
+    <!-- Ear ornaments -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M36,62 Q34,68 36,72 Q40,74 40,68 Q40,62 36,62 Z" />
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M72,62 Q74,68 72,72 Q68,74 68,68 Q68,62 72,62 Z" />
+
+    <!-- Karna (ear pendants) -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M36,72 L34,80 L38,80 Z" />
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M72,72 L70,80 L74,80 Z" />
+
+    <!-- Necklace suggestion -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M42,76 Q54,84 66,76"
+        android:strokeColor="#F5C518"
+        android:strokeWidth="2" />
+
+</vector>

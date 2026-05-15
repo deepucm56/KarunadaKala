@@ -1,0 +1,72 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="200dp"
+    android:viewportWidth="320"
+    android:viewportHeight="200">
+
+    <!-- Yellow top stripe (Karnataka flag - Kannada: ಕನ್ನಡ ಧ್ವಜ) -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M0,0 L320,0 L320,100 L0,100 Z" />
+
+    <!-- Red bottom stripe -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M0,100 L320,100 L320,200 L0,200 Z" />
+
+    <!-- State Emblem / Ganda Bherunda (mythical two-headed bird) in center -->
+    <!-- Ganda Bherunda - simplified representation -->
+    <!-- Center body -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M150,80 Q160,70 170,80 Q175,100 160,110 Q145,100 150,80 Z" />
+
+    <!-- Left wing -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M150,85 Q130,75 120,80 Q130,90 145,92 Z" />
+
+    <!-- Right wing -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M170,85 Q190,75 200,80 Q190,90 175,92 Z" />
+
+    <!-- Left head -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M135,72 Q130,62 120,65 Q118,72 125,75 Q132,76 135,72 Z" />
+
+    <!-- Right head -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M185,72 Q190,62 200,65 Q202,72 195,75 Q188,76 185,72 Z" />
+
+    <!-- Left beak -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M120,64 L113,67 L120,70 Z" />
+
+    <!-- Right beak -->
+    <path
+        android:fillColor="#C0392B"
+        android:pathData="M200,64 L207,67 L200,70 Z" />
+
+    <!-- Tail feathers -->
+    <path
+        android:fillColor="#1A0A00"
+        android:pathData="M155,108 L150,125 L160,120 L170,125 L165,108 Z" />
+
+    <!-- Crown dots on heads -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M123,63 m-2,0 a2,2 0,1,0 4,0 a2,2 0,1,0 -4,0" />
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M197,63 m-2,0 a2,2 0,1,0 4,0 a2,2 0,1,0 -4,0" />
+
+    <!-- Gem/jewel in chest -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M158,92 m-4,0 a4,4 0,1,0 8,0 a4,4 0,1,0 -8,0" />
+
+</vector>

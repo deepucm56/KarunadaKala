@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Karnataka Flag Colors -->
+    <color name="karnataka_yellow">#F5C518</color>
+    <color name="karnataka_yellow_dark">#E0A800</color>
+    <color name="karnataka_yellow_light">#FFF3CD</color>
+    <color name="karnataka_red">#C0392B</color>
+    <color name="karnataka_red_dark">#96281B</color>
+    <color name="karnataka_red_light">#E74C3C</color>
+
+    <!-- Background Colors -->
+    <color name="bg_primary">#FFFAF0</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_surface">#FFF5E1</color>
+    <color name="bg_dark">#1A0A00</color>
+    <color name="bg_splash">#1A0A00</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A0A00</color>
+    <color name="text_secondary">#6B4226</color>
+    <color name="text_hint">#B0906E</color>
+    <color name="text_on_red">#FFFFFF</color>
+    <color name="text_on_yellow">#1A0A00</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_gold">#D4A017</color>
+    <color name="accent_saffron">#FF6B00</color>
+    <color name="accent_green">#2E7D32</color>
+
+    <!-- Status Colors -->
+    <color name="status_open">#27AE60</color>
+    <color name="status_closed">#E74C3C</color>
+    <color name="status_upcoming">#F39C12</color>
+
+    <!-- Divider & Border -->
+    <color name="divider">#E8D5B0</color>
+    <color name="border">#D4B896</color>
+    <color name="shadow">#40000000</color>
+
+    <!-- Map Colors -->
+    <color name="map_workshop_pin">#C0392B</color>
+    <color name="map_performance_pin">#F5C518</color>
+    <color name="map_artisan_pin">#FF6B00</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_selected">#C0392B</color>
+    <color name="bottom_nav_unselected">#B0906E</color>
+    <color name="bottom_nav_bg">#FFFFFF</color>
+
+    <!-- Chip Colors -->
+    <color name="chip_performing_art_bg">#FDE8E0</color>
+    <color name="chip_performing_art_text">#C0392B</color>
+    <color name="chip_handicraft_bg">#FFF3CD</color>
+    <color name="chip_handicraft_text">#8B6914</color>
+    <color name="chip_folk_dance_bg">#E8F5E9</color>
+    <color name="chip_folk_dance_text">#2E7D32</color>
+    <color name="chip_music_bg">#E3F2FD</color>
+    <color name="chip_music_text">#1565C0</color>
+    <color name="chip_textile_bg">#F3E5F5</color>
+    <color name="chip_textile_text">#6A1B9A</color>
+</resources>

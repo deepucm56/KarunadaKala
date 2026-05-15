@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.karunadakala.app-mergeDebugResources-70:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\gurup\\.gradle\\caches\\transforms-3\\e7b0bbb500fc146f6be55de55d6ea738\\transformed\\material-1.11.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "64",
+                        "endOffsets": "115"
+                    }
+                }
+            ]
+        }
+    ]
+}

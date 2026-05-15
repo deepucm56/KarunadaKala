@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1050427884015",
+    "project_id": "karunadu-kalaseva-source-e7c4d",
+    "storage_bucket": "karunadu-kalaseva-source-e7c4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1050427884015:android:14f602651fba284492f61a",
+        "android_client_info": {
+          "package_name": "com.karunadakala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnyHg4IS6RbcN6PVeHivZpVlzM0txtx28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

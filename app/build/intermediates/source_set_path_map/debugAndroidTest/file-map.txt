@@ -1,0 +1,6 @@
+com.karunadakala.test.app-core-1.5.0-0 C:\Users\NAGARAJ\.gradle\caches\transforms-3\6df84c4f1aecd569c0ecc712ad6dc298\transformed\core-1.5.0\res
+com.karunadakala.test.app-annotation-experimental-1.3.1-1 C:\Users\NAGARAJ\.gradle\caches\transforms-3\af1b6b7519e1f662312a1b85b89b0d5d\transformed\annotation-experimental-1.3.1\res
+com.karunadakala.test.app-androidTest-2 C:\Users\NAGARAJ\Downloads\KarunadaKala\app\build\generated\res\resValues\androidTest\debug
+com.karunadakala.test.app-mergeDebugAndroidTestResources-3 C:\Users\NAGARAJ\Downloads\KarunadaKala\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.karunadakala.test.app-mergeDebugAndroidTestResources-4 C:\Users\NAGARAJ\Downloads\KarunadaKala\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.karunadakala.test.app-merged_res-5 C:\Users\NAGARAJ\Downloads\KarunadaKala\app\build\intermediates\merged_res\debugAndroidTest

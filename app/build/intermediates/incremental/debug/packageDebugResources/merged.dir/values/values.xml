@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_gold">#D4A017</color>
+    <color name="accent_green">#2E7D32</color>
+    <color name="accent_saffron">#FF6B00</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_dark">#1A0A00</color>
+    <color name="bg_primary">#FFFAF0</color>
+    <color name="bg_splash">#1A0A00</color>
+    <color name="bg_surface">#FFF5E1</color>
+    <color name="border">#D4B896</color>
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_selected">#C0392B</color>
+    <color name="bottom_nav_unselected">#B0906E</color>
+    <color name="chip_folk_dance_bg">#E8F5E9</color>
+    <color name="chip_folk_dance_text">#2E7D32</color>
+    <color name="chip_handicraft_bg">#FFF3CD</color>
+    <color name="chip_handicraft_text">#8B6914</color>
+    <color name="chip_music_bg">#E3F2FD</color>
+    <color name="chip_music_text">#1565C0</color>
+    <color name="chip_performing_art_bg">#FDE8E0</color>
+    <color name="chip_performing_art_text">#C0392B</color>
+    <color name="chip_textile_bg">#F3E5F5</color>
+    <color name="chip_textile_text">#6A1B9A</color>
+    <color name="divider">#E8D5B0</color>
+    <color name="karnataka_red">#C0392B</color>
+    <color name="karnataka_red_dark">#96281B</color>
+    <color name="karnataka_red_light">#E74C3C</color>
+    <color name="karnataka_yellow">#F5C518</color>
+    <color name="karnataka_yellow_dark">#E0A800</color>
+    <color name="karnataka_yellow_light">#FFF3CD</color>
+    <color name="map_artisan_pin">#FF6B00</color>
+    <color name="map_performance_pin">#F5C518</color>
+    <color name="map_workshop_pin">#C0392B</color>
+    <color name="shadow">#40000000</color>
+    <color name="status_closed">#E74C3C</color>
+    <color name="status_open">#27AE60</color>
+    <color name="status_upcoming">#F39C12</color>
+    <color name="text_hint">#B0906E</color>
+    <color name="text_on_red">#FFFFFF</color>
+    <color name="text_on_yellow">#1A0A00</color>
+    <color name="text_primary">#1A0A00</color>
+    <color name="text_secondary">#6B4226</color>
+    <dimen name="artisan_avatar_size">80dp</dimen>
+    <dimen name="artisan_hero_height">250dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_image_height">200dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="icon_xl">48dp</dimen>
+    <dimen name="map_bottom_sheet_peek">100dp</dimen>
+    <dimen name="radius_circle">50dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="splash_logo_size">160dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <string name="all_crafts">All Crafts</string>
+    <string name="app_name">Karunada Kala</string>
+    <string name="app_tagline">ಕರ್ನಾಟಕದ ಹೆಮ್ಮೆ · Karnataka\'s Pride</string>
+    <string name="artisan_profile_title">Artisan Profile</string>
+    <string name="awards">Awards &amp; Recognition</string>
+    <string name="buy_products">🛒 Buy Products</string>
+    <string name="call_artisan">📞 Call Artisan</string>
+    <string name="catalog_subtitle">Explore the timeless traditions and masterpieces of Karnataka\'s heritage.</string>
+    <string name="catalog_title">Cultural Catalog</string>
+    <string name="category_folk_dance">FOLK DANCE</string>
+    <string name="category_handicraft">HANDICRAFT</string>
+    <string name="category_music">CLASSICAL MUSIC</string>
+    <string name="category_painting">PAINTING</string>
+    <string name="category_performing_art">PERFORMING ART</string>
+    <string name="category_textile">TEXTILE</string>
+    <string name="cd_art_form_image">Art form image</string>
+    <string name="cd_artisan_photo">Artisan photo</string>
+    <string name="cd_back_button">Go back</string>
+    <string name="cd_filter">Filter options</string>
+    <string name="cd_menu">Open menu</string>
+    <string name="cd_profile">View profile</string>
+    <string name="cd_search">Search</string>
+    <string name="email_hint">Email Address</string>
+    <string name="error_loading">Failed to load. Please try again.</string>
+    <string name="error_network">Check your internet connection.</string>
+    <string name="events_subtitle">Nearby Performances &amp; Workshops</string>
+    <string name="events_title">Event Feed</string>
+    <string name="experience_hint">Experience Level</string>
+    <string name="filter_all">All</string>
+    <string name="filter_festival">Festivals</string>
+    <string name="filter_performance">Performances</string>
+    <string name="filter_workshop">Workshops</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">1050427884015</string>
+    <string name="get_directions">Get Directions</string>
+    <string name="google_api_key" translatable="false">AIzaSyCnyHg4IS6RbcN6PVeHivZpVlzM0txtx28</string>
+    <string name="google_app_id" translatable="false">1:1050427884015:android:14f602651fba284492f61a</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCnyHg4IS6RbcN6PVeHivZpVlzM0txtx28</string>
+    <string name="google_storage_bucket" translatable="false">karunadu-kalaseva-source-e7c4d.firebasestorage.app</string>
+    <string name="guest_user">Guest User</string>
+    <string name="handicrafts">Handicrafts</string>
+    <string name="learn_more">Learn More</string>
+    <string name="loading">Loading…</string>
+    <string name="map_search_hint">Search craft clusters…</string>
+    <string name="map_title">Artisan Map</string>
+    <string name="message_hint">Tell us why you want to learn…</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_profile">Profile</string>
+    <string name="no_artisans">No artisans found in this area.</string>
+    <string name="no_events">No events found nearby.</string>
+    <string name="performing_arts">Performing Arts</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="products">Products Available</string>
+    <string name="profile_title">My Profile</string>
+    <string name="project_id" translatable="false">karunadu-kalaseva-source-e7c4d</string>
+    <string name="read_more">Read More</string>
+    <string name="register_now">Register Now</string>
+    <string name="registration_success">Registration submitted! We\'ll contact you soon.</string>
+    <string name="search_hint">Search art forms…</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="sign_up_workshop">📝 Sign Up for Workshop</string>
+    <string name="students_trained">Students Trained</string>
+    <string name="submit_registration">Submit Registration</string>
+    <string name="tap_to_call">Call Artisan</string>
+    <string name="textiles">Textiles</string>
+    <string name="view_profile">View Profile</string>
+    <string name="watch_video">Watch Video</string>
+    <string name="workshop_subtitle">Learn from Karnataka\'s master artisans</string>
+    <string name="workshop_title">Workshop Sign-Up</string>
+    <string name="workshops_conducted">Workshops Conducted</string>
+    <string name="years_experience">years of experience</string>
+    <style name="TextAppearance.KarunadaKala.Body1" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.KarunadaKala.BottomNavActive" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="TextAppearance.KarunadaKala.BottomNavInactive" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="TextAppearance.KarunadaKala.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="TextAppearance.KarunadaKala.Headline1" parent="TextAppearance.MaterialComponents.Headline1">
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="TextAppearance.KarunadaKala.Headline2" parent="TextAppearance.MaterialComponents.Headline2">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="TextAppearance.KarunadaKala.Headline6" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="Theme.KarunadaKala" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/karnataka_red</item>
+        <item name="colorPrimaryVariant">@color/karnataka_red_dark</item>
+        <item name="colorOnPrimary">@color/text_on_red</item>
+        <item name="colorSecondary">@color/karnataka_yellow</item>
+        <item name="colorSecondaryVariant">@color/karnataka_yellow_dark</item>
+        <item name="colorOnSecondary">@color/text_on_yellow</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="colorSurface">@color/bg_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/karnataka_red</item>
+        <item name="android:navigationBarColor">@color/bottom_nav_bg</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.KarunadaKala.Body1</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearance.KarunadaKala.Headline6</item>
+    </style>
+    <style name="Theme.KarunadaKala.Splash" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="windowSplashScreenBackground">@color/bg_splash</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">1500</item>
+        <item name="postSplashScreenTheme">@style/Theme.KarunadaKala</item>
+    </style>
+    <style name="Widget.KarunadaKala.AppBar" parent="Widget.Design.AppBarLayout">
+        <item name="android:background">@color/karnataka_red</item>
+        <item name="elevation">6dp</item>
+    </style>
+    <style name="Widget.KarunadaKala.BottomNavigation" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemTextColor">@color/bottom_nav_selector</item>
+        <item name="itemIconTint">@color/bottom_nav_selector</item>
+        <item name="android:background">@color/bottom_nav_bg</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.KarunadaKala.BottomNavActive</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.KarunadaKala.BottomNavInactive</item>
+    </style>
+    <style name="Widget.KarunadaKala.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="backgroundTint">@color/karnataka_red</item>
+        <item name="android:textColor">@color/text_on_red</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.03</item>
+    </style>
+    <style name="Widget.KarunadaKala.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="strokeColor">@color/karnataka_red</item>
+        <item name="android:textColor">@color/karnataka_red</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Widget.KarunadaKala.Button.Yellow" parent="Widget.MaterialComponents.Button">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="backgroundTint">@color/karnataka_yellow</item>
+        <item name="android:textColor">@color/text_on_yellow</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Widget.KarunadaKala.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/bg_card</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+    <style name="Widget.KarunadaKala.Chip" parent="Widget.MaterialComponents.Chip.Filter">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="chipMinHeight">36dp</item>
+    </style>
+    <style name="Widget.KarunadaKala.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/border</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+    <style name="Widget.KarunadaKala.Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/karnataka_red</item>
+        <item name="titleTextColor">@color/text_on_red</item>
+        <item name="titleTextAppearance">@style/TextAppearance.KarunadaKala.Headline6</item>
+    </style>
+</resources>

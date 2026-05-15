@@ -1,0 +1,3 @@
+com.karunadakala.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
