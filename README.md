@@ -336,4 +336,5 @@ Splash Screen          → Karnataka Flag + animated app name
 
 *Built with ❤️ for Karnataka · MindMatrix VTU Internship 2026*
 #   K a r u m a d a - K a l a - S o u r c e  
+ #   K a r u m a d a - K a l a - S o u r c e  
  
